@@ -89,8 +89,24 @@ Use no fim de cada semana:
 
 ---
 
-## Como Colocar no GitHub
+# Assistente de Planejamento com IA — Analista de Dados Júnior (90 Dias)
 
-1. Crie um novo repositório vazio no GitHub (ex.: `planner-ia-analista-dados-90d`).
-2. Crie o arquivo `README.md` na raiz do repositório e cole o conteúdo acima.
-3. Se preferir enviar pelo terminal na pasta do projeto:
+Projeto prático de planejamento estruturado com IA, composto por um **Planner** de 90 dias (plano de ação, rotina semanal, obstáculos e acompanhamento) e **5 habilidades reutilizáveis** para manter o plano andando sem repetir prompts do zero.
+
+## Objetivo
+
+Conquistar uma vaga de **Analista de Dados Júnior** (presencial, híbrido ou remoto) em até **90 dias**, com portfólio prático, currículo e LinkedIn alinhados, rotina consistente de candidaturas e revisão semanal.
+
+## Estrutura do Projeto
+
+- **Plano de Ação:** dividido em 3 fases (**Dias 1–30**, **Dias 31–60** e **Dias 61–90**), cobrindo base em SQL, projetos no GitHub, currículo/LinkedIn, candidaturas e preparação para entrevistas.
+- **Rotina Semanal:** blocos práticos de segunda a sexta, revisão aos sábados e descanso/compensação aos domingos.
+- **Obstáculos e Alternativas:** riscos principais com gatilhos de alerta e Plano B para destravar a execução.
+- **Acompanhamento:** registro semanal de avanços, pendências e ajustes.
+- **5 Habilidades de IA:** prompts reutilizáveis para esclarecer o objetivo, gerar o plano de ação, adaptar à rotina, antecipar obstáculos e revisar o progresso.
+
+## Como Usar
+
+1. Monte e acompanhe o plano no **Notion** usando as 4 seções principais e os registros semanais.
+2. Acione as **5 habilidades** na IA conforme a etapa do ciclo (início, ajuste de agenda, gargalo ou fechamento semanal).
+3. Atualize o progresso no GitHub sempre que publicar novos projetos ou evoluir a documentação.
