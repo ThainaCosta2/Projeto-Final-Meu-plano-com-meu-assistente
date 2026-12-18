@@ -1,4 +1,4 @@
-# Assistente de Planejamento com IA — Analista de Dados Júnior (90 Dias)
+# Assistente de Planejamento com IA — Analista de Dados Júnior (90 Dias).
 
 Projeto de planejamento estruturado com IA composto por um **Planner** de 90 dias e **5 habilidades reutilizáveis** para organizar a execução e manter o plano andando sem repetir prompts do zero.
 
